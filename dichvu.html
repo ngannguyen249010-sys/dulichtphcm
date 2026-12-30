@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Trang Gioi Thieu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+      body {
+        background-color: #f6ffed;
+      }
+       header .container-fluid {
+            background: linear-gradient(135deg, #c4e4fa, #e0fbfd) !important;
+            padding: 40px !important;
+        }
+
+        header h1 {
+            font-size: 35px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+        header .logo {
+            width: 250px;
+            height: auto;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            }
+
+         .navbar {
+            background-color: #c6f5fd;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 20px;
+        }
+
+        .navbar-brand {
+            color: #2798da !important;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #2798da !important;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #2798da !important;
+            background-color: #bef7c1;
+            border-radius: 8px;
+        }
+        .card {
+      background-color: #ddebf5;
+      border: 1px solid #c2e8f4;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(219, 112, 147, 0.12);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 6px 15px rgba(219, 112, 147, 0.25);
+    }
+    .card-body {
+      background-color: #e1f0f5;
+      padding: 15px;
+      
+    }
+    .card h4 {
+      color: #ff0000;
+      font-weight: bold;
+    }
+
+        .blog-post-title {
+            color: #a65d76;
+            font-weight: bold;
+        }
+
+        h3,h4 {
+            color: #6aa779;
+        }
+
+        .veditour {
+            font-size: 35px;
+            text-align: center;
+            font-weight: bold;
+            color: #ff0000;
+        }
+        .blog-post img {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        .table {
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .bg-light {
+            border-radius: 12px;
+            background-color: #c0f0f8 !important;
+        }
+
+        .blog-post p {
+            line-height: 1.7;
+        }
+        .modal-content {
+      background-color: #000000;
+      border: 2px solid #000000;
+      border-radius: 12px;
+    }
+    .modal-header {
+      background-color: #d9e8fa;
+      color: #000000;
+      border-bottom: 1px solid #000000;
+    }
+    .modal-title {
+      color: #549cee;
+      font-weight: bold;
+    }
+    .modal-body {
+      background-color: #eef5f8;
+      color: #000000;
+      padding: 25px;
+      font-size: 18px;
+    }
+    .modal-footer {
+      background-color: #d9e8fa;
+      border-top: 1px solid #000000;
+    }
+    .modal-footer .btn-danger {
+      background-color: #d5d9f1;
+      border-color: #000000;
+      color: rgb(0, 0, 0);
+    }
+    .modal-footer .btn-danger:hover {
+      background-color: #ebc8e5;
+      border-color: #d77fa2;
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="container-fluid p-5 bg-primary text-white text-center">
+      <img src="logo.png" alt="Logo" class="logo">
+      <h1 style="color: #e42f2f;">DU LỊCH SÔNG NƯỚC TP.HỒ CHÍ MINH</h1>
+      <p style="color: #e03535;">WELCOME TO HO CHI MINH CITY</p> 
+    </div>
+    </header>   
+        
+        
+        <div class="container mt-5">
+        
+            <!-- nav -->
+            <div class="row">
+            <nav class="navbar navbar-expand-lg -tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="bt1.html"> <i class="bi bi-house"></i>Trang chủ</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="gioithieu.html"><i class="bi bi"></i>Giới Thiệu</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="dichvu.html" target="_blank"><i class="bi bi"></i>Dịch Vụ</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi"></i>
+                        Đặt phòng
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="https://www.agoda.com/vi-vn/city/ho-chi-minh-city-vn.html?msockid=23c5769c83226fc419f46ea382b86ef4&cid=-42&ds=F37nk%2BUTY9elHntf">KHÁCH SẠN</a></li>
+                          <li><a class="dropdown-item" href="https://chothuevilla.com.vn/danh-muc/cho-thue-villa-tphcm/">VILLA</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li><a class="dropdown-item" href="https://mia.vn/cam-nang-du-lich/top-resort-gan-sai-gon-15358">RESORT</a></li>
+                        </ul>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true"><i class="bi bi-phone-vibrate"></i>Tin Tức</a>
+                      </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                      <input class="form-control me-2" type="search" placeholder="Tìm kiếm" aria-label="Search"/>
+                      <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                  </div>
+                </div>
+                </div>
+              </nav>
+            
+              <div class="veditour">Vé Đi Tour🔥</div>
+
+              <div class="row mt-3">
+                <div class="col-md-3">
+                    <div class="card" >
+                        <img src="songnuoc1.png" alt="w-100" height="350px">
+                        <div class="card-body"></div>
+                        <h4>-Tour ngắm Sông Sài Gòn ⭐⭐⭐⭐⭐</h4>
+                        <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp</p>
+                        <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                    </div>
+                </div>
+        
+                <div class="col-md-3">
+                    <div class="card" >
+                        <img src="songnuoc2.png" alt="w-100" height="350px">
+                        <div class="card-body"></div>
+                        <h4>-Bãi Biển TPHCM ⭐⭐⭐⭐⭐</h4>
+                        <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                        <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                    </div>
+                </div>
+        
+                <div class="col-md-3">
+                    <div class="card" >
+                        <img src="songnuoc3.png" alt="w-100" height="350px">
+                        <div class="card-body"></div>
+                        <h4>-Cầu Ba Son ⭐⭐⭐⭐⭐<br></h4>
+                        <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                        <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                    </div>
+                </div>
+        
+                <div class="col-md-3">
+                    <div class="card" >
+                        <img src="du-thuyen-sai-gon-1536x864.png" alt="w-100" height="350px">
+                        <div class="card-body"></div>
+                        <h4>-Tòa Lemart 81 ⭐⭐⭐⭐⭐</h4>
+                        <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                        <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                    </div>
+                </div>
+            </div>
+    
+    
+        <div class="row mt-3">
+            <div class="col-md-3">
+                <div class="card" >
+                    <img src="du-lich-tren-song-sai-gon.png" alt="w-100" height="350px">
+                    <div class="card-body"></div>
+                    <h4>-Đầm sen nước ⭐⭐⭐⭐⭐</h4>
+                    <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                    <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                </div>
+            </div>
+    
+            <div class="col-md-3">
+                <div class="card" >
+                    <img src="songnuoc1.png" alt="w-100" height="350px">
+                    <div class="card-body"></div>
+                    <h4>-Thảo Cầm Viên ⭐⭐⭐⭐⭐</h4>
+                    <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                    <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                </div>
+            </div>
+    
+            <div class="col-md-3">
+                <div class="card" >
+                    <img src="songnuoc2.png" alt="w-100" height="350px">
+                    <div class="card-body"></div>
+                    <h4>-Khu Vui Suối Tiên ⭐⭐⭐⭐⭐</h4>
+                    <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                    <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                </div>
+            </div>
+    
+            <div class="col-md-3">
+                <div class="card" >
+                    <img src="songnuoc3.png" alt="w-100" height="350px">
+                    <div class="card-body"></div>
+                    <h4>-Đầm sen khô ⭐⭐⭐⭐⭐</h4>
+                    <p>Khu vui chơi lí tưởng để tham quan giải trí, ngắm cảnh đẹp.</p>
+                    <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#myModal">Read more</button>
+                </div>
+            </div>
+        </div>
+<!-- Modal -->
+        <div class="modal fade" id="myModal" tabindex="-1">
+            <div class="modal-dialog">
+            <div class="modal-content">
+         
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h5 class="modal-title">Liên hệ</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+  
+        <!-- Modal body -->
+        <div class="modal-body">
+          Liên Hệ sdt:+84 888 999 999 (Mua/Bán) <br>
+          Cảm ơn bạn đã quan tâm đến khu lịch đi tour của chúng tôi!
+        </div>
+  
+        <!-- Modal footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr>
+  <p>💗Chào mừng đến khu du lịch HCM !
+    Nơi mang đến phong cách thời trang trẻ trung, năng động hiện đại
+</p>
+<blockquote>
+  <p>Thời trang hiện đại<strong> phong cách phối đồ</strong> theo mọi lứa tuổi.</p>
+</blockquote>
+<p>🌟Chúng tôi mong muốn mang đến cho khách hàng những sản phẩm đẹp, chất lượng với mức giá hợp lý.</p>
+<h3>Bảng bán được ra thị trường</h3>
+<p>📊Dưới đây là thống kê một số sản phẩm được khách hàng quan tâm và lựa chọn nhiều</p>
+<h6>🎁Shop Mát Mẻ dự tính sẽ mở thêm chi nhánh ở TP.HCM với khai trương ưu đãi giảm 36%</h6>
+                    <ul>
+                        <li>🔖Khuyến mãi khai trương</li>
+                        <li>🛍️Ra mắt mẫu thời trang mới</li>
+                        <br>
+                        <hr>
+        <div class="col-md-4">
+            <div class="position-sticky" style="top: 2rem;">
+              <div class="p-4 mb-3 bg-light rounded">
+                <h4 class="fst-italic">Thông tin Liên Hệ</h4>
+                <p class="mb-0">-Địa chỉ : CS1:F9/6747 N3, Xã Xuân Thới Thượng, <br>
+                -SDT: +84 888 999 999</p>
+              </div>
+
+        <div><h3>-Cách liên hệ-</h3>
+        <ul>
+            <li>Đến trụ sở để làm thông tin</li>
+            <li>Liên hệ SDT: +89 888 999 999</li>
+        </ul></div>
+
+    <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top"> <div class="col mb-3"> <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> </a> <p class="text-body-secondary">© 2026</p> </div> <div class="col mb-3"></div> <div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> <div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> <div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> </footer>
+
+</body>
+</html>
+        
+    
+    
